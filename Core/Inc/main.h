@@ -49,6 +49,8 @@ extern "C" {
 
 /* USER CODE END EM */
 
+void HAL_TIM_MspPostInit(TIM_HandleTypeDef *htim);
+
 /* Exported functions prototypes ---------------------------------------------*/
 void Error_Handler(void);
 
@@ -57,6 +59,18 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define PURGE_Pin GPIO_PIN_6
+#define PURGE_GPIO_Port GPIOC
+#define HUMIDIFIER_Pin GPIO_PIN_7
+#define HUMIDIFIER_GPIO_Port GPIOC
+#define H_VALVE_Pin GPIO_PIN_8
+#define H_VALVE_GPIO_Port GPIOD
+#define CS_CARD_Pin GPIO_PIN_15
+#define CS_CARD_GPIO_Port GPIOA
+#define CS_TEMPERATURE_Pin GPIO_PIN_8
+#define CS_TEMPERATURE_GPIO_Port GPIOC
+#define MANUAL_Pin GPIO_PIN_0
+#define MANUAL_GPIO_Port GPIOD
 
 /* USER CODE BEGIN Private defines */
 
