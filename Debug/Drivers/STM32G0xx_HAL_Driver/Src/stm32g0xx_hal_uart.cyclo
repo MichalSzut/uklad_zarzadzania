@@ -41,7 +41,7 @@
 ../Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_uart.c:2993:19:HAL_LIN_SendBreak	2
 ../Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_uart.c:3038:23:HAL_UART_GetState	1
 ../Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_uart.c:3054:10:HAL_UART_GetError	1
-../Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_uart.c:3100:19:UART_SetConfig	48
+../Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_uart.c:3100:19:UART_SetConfig	56
 ../Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_uart.c:3311:6:UART_AdvFeatureConfig	10
 ../Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_uart.c:3385:19:UART_CheckIdleState	5
 ../Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_uart.c:3454:19:UART_WaitOnFlagUntilTimeout	10
